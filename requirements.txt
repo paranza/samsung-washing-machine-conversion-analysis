@@ -1,0 +1,11 @@
+# Packages for the analysis notebooks 02 to 05 (Python 3.13).
+# Install with:  pip install -r requirements.txt
+pandas==2.2.3
+numpy==2.2.1
+pyarrow==24.0.0        # .parquet tables
+statsmodels==0.14.6    # logit models
+scikit-learn==1.6.1    # k-means, PCA, MDS, validation scores
+scipy==1.15.2
+matplotlib==3.10.0
+patsy                  # model formulas
+notebook               # to open the .ipynb files in Jupyter

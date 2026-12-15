@@ -1,0 +1,18 @@
+# Keep only the README, dependency list, and public analysis code.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/code/
+**/*.zip
+
+/code/*
+!/code/nbbuild.py
+!/code/build_cleaning.py
+!/code/build_tiers.py
+!/code/build_models.py
+!/code/build_robustness.py
+!/code/02_data_cleaning.ipynb
+!/code/03_price_tiers.ipynb
+!/code/04_logit_models.ipynb
+!/code/05_robustness.ipynb
